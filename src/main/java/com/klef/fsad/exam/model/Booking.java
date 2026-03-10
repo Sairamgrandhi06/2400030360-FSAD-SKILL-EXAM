@@ -6,8 +6,8 @@ import jakarta.persistence.Table;
 
 @Entity
 @Table(name="booking")
-public class Booking 
-{
+public class Booking {
+
     @Id
     private int bookingId;
 
@@ -15,9 +15,7 @@ public class Booking
     private String date;
     private String status;
 
-    public Booking() {
-        
-    }
+    public Booking() {}
 
     public int getBookingId() {
         return bookingId;

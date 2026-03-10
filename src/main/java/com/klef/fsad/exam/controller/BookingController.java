@@ -8,20 +8,18 @@ import com.klef.fsad.exam.service.BookingService;
 
 @RestController
 @RequestMapping("/booking")
-public class BookingController 
-{
+public class BookingController {
+
     @Autowired
     private BookingService bookingService;
 
     @PostMapping("/add")
-    public Booking addBooking(@RequestBody Booking booking)
-    {
+    public Booking addBooking(@RequestBody Booking booking) {
         return bookingService.addBooking(booking);
     }
 
     @DeleteMapping("/delete/{id}")
-    public String deleteBooking(@PathVariable int id)
-    {
+    public String deleteBooking(@PathVariable int id) {
         return bookingService.deleteBooking(id);
     }
 }

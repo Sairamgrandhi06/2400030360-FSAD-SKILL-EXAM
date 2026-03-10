@@ -7,19 +7,17 @@ import com.klef.fsad.exam.model.Booking;
 import com.klef.fsad.exam.repository.BookingRepository;
 
 @Service
-public class BookingService 
-{
+public class BookingService {
+
     @Autowired
     private BookingRepository bookingRepository;
 
-    public Booking addBooking(Booking booking)
-    {
+    public Booking addBooking(Booking booking) {
         return bookingRepository.save(booking);
     }
 
-    public String deleteBooking(int id)
-    {
+    public String deleteBooking(int id) {
         bookingRepository.deleteById(id);
-        return "Booking Deleted Successfully";
+        return "Booking Deleted";
     }
 }
